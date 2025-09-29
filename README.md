@@ -30,6 +30,10 @@ JankStats result (load = 2, 30s window)
 ```
 
 How to reproduce
+
+https://github.com/user-attachments/assets/a9d7fb5f-36ef-463d-9883-adc4d521f5e0
+
+
 1) Launch the app, tap Start, set Compute Load = 2. Let it run ~30s.
 2) Watch the Jank % on screen, or in Logcat filter by tag: Telemetry.
 
