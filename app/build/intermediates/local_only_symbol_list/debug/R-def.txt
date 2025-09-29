@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_notification
+string app_name
+string avg_latency
+string compute_load
+string foreground_notification_content
+string foreground_notification_title
+string frame_latency
+string jank_frames
+string jank_percentage
+string power_save_mode
+string start_processing
+string stop_processing
+style Base.Theme.TelemetryLab
+style Theme.TelemetryLab
+xml backup_rules
+xml data_extraction_rules

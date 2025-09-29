@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-merged_res-56:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-main-58:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-merged_res-56:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-main-58:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.telemetry.lab.app-merged_res-56:/drawable_ic_notification.xml.flat",
+        "source": "com.telemetry.lab.app-main-58:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-merged_res-56:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.5\\com.telemetry.lab.app-main-58:\\drawable\\ic_notification.xml"
+    }
+]

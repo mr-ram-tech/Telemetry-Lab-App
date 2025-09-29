@@ -1,0 +1,58 @@
+com.telemetry.lab.app-ui-text-release-0 C:\Users\DELL\.gradle\caches\transforms-3\023d63062484f688e229e681238be4e9\transformed\ui-text-release\res
+com.telemetry.lab.app-runtime-saveable-release-1 C:\Users\DELL\.gradle\caches\transforms-3\0768dd1634027c44552d4ec3748d51eb\transformed\runtime-saveable-release\res
+com.telemetry.lab.app-lifecycle-livedata-core-ktx-2.7.0-2 C:\Users\DELL\.gradle\caches\transforms-3\0b0b373886496d3cf6c95ec501f446e5\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.telemetry.lab.app-lifecycle-process-2.7.0-3 C:\Users\DELL\.gradle\caches\transforms-3\0e08afed21e18131f5a6eecab0af33d9\transformed\lifecycle-process-2.7.0\res
+com.telemetry.lab.app-profileinstaller-1.3.0-4 C:\Users\DELL\.gradle\caches\transforms-3\0f404341ab2445fdaca45d4cc09c3c0a\transformed\profileinstaller-1.3.0\res
+com.telemetry.lab.app-lifecycle-viewmodel-ktx-2.7.0-5 C:\Users\DELL\.gradle\caches\transforms-3\11dc2c34aa21042fa495dffc6d7d3f8c\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.telemetry.lab.app-startup-runtime-1.1.1-6 C:\Users\DELL\.gradle\caches\transforms-3\1e79bcb2431dc0183a90398c9479481f\transformed\startup-runtime-1.1.1\res
+com.telemetry.lab.app-foundation-release-7 C:\Users\DELL\.gradle\caches\transforms-3\1f711f0893d11280ff5df8a635dffbe3\transformed\foundation-release\res
+com.telemetry.lab.app-runtime-release-8 C:\Users\DELL\.gradle\caches\transforms-3\2436396582382c93b23c8cb37886ea62\transformed\runtime-release\res
+com.telemetry.lab.app-room-ktx-2.5.0-9 C:\Users\DELL\.gradle\caches\transforms-3\2634b56f97c08f957cb47321266d0c99\transformed\room-ktx-2.5.0\res
+com.telemetry.lab.app-room-runtime-2.5.0-10 C:\Users\DELL\.gradle\caches\transforms-3\2d2cc9acc844c5ed886f79fa51d6affe\transformed\room-runtime-2.5.0\res
+com.telemetry.lab.app-material3-release-11 C:\Users\DELL\.gradle\caches\transforms-3\31e24002524866fafd29e0b7ba1bd24e\transformed\material3-release\res
+com.telemetry.lab.app-animation-core-release-12 C:\Users\DELL\.gradle\caches\transforms-3\3df6232507ad54a80ea6824fb426220f\transformed\animation-core-release\res
+com.telemetry.lab.app-foundation-layout-release-13 C:\Users\DELL\.gradle\caches\transforms-3\431eaf34b796414d45cf940db2efea3e\transformed\foundation-layout-release\res
+com.telemetry.lab.app-ui-graphics-release-14 C:\Users\DELL\.gradle\caches\transforms-3\458f4efa802b57af479554c0e61f4645\transformed\ui-graphics-release\res
+com.telemetry.lab.app-sqlite-framework-2.3.0-15 C:\Users\DELL\.gradle\caches\transforms-3\496e610aa06aa3d22bcb9d0fb2aec9d3\transformed\sqlite-framework-2.3.0\res
+com.telemetry.lab.app-activity-ktx-1.8.2-16 C:\Users\DELL\.gradle\caches\transforms-3\49bc2edecd1b070c12ef9caab8c2797b\transformed\activity-ktx-1.8.2\res
+com.telemetry.lab.app-lifecycle-viewmodel-savedstate-2.7.0-17 C:\Users\DELL\.gradle\caches\transforms-3\4e0c404d798c7c25cf43875600dedf9f\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.telemetry.lab.app-ui-geometry-release-18 C:\Users\DELL\.gradle\caches\transforms-3\59e93954ea8a5559409b3a4ddf93e32d\transformed\ui-geometry-release\res
+com.telemetry.lab.app-animation-release-19 C:\Users\DELL\.gradle\caches\transforms-3\5eb4e2feecb4698229ad9cc2fa7e7690\transformed\animation-release\res
+com.telemetry.lab.app-ui-release-20 C:\Users\DELL\.gradle\caches\transforms-3\5ff2535f54c4311714b28099d52fb234\transformed\ui-release\res
+com.telemetry.lab.app-ui-tooling-data-release-21 C:\Users\DELL\.gradle\caches\transforms-3\66c65694b96bc05834dddc562e79a9bc\transformed\ui-tooling-data-release\res
+com.telemetry.lab.app-lifecycle-service-2.7.0-22 C:\Users\DELL\.gradle\caches\transforms-3\6ab9fceb6af48b5edf982b94a9a4cc14\transformed\lifecycle-service-2.7.0\res
+com.telemetry.lab.app-material-icons-core-release-23 C:\Users\DELL\.gradle\caches\transforms-3\78a0775a8eaa16773001b6366c88a1c1\transformed\material-icons-core-release\res
+com.telemetry.lab.app-core-runtime-2.2.0-24 C:\Users\DELL\.gradle\caches\transforms-3\79a7ac8098e1f1b252774e117a9ac734\transformed\core-runtime-2.2.0\res
+com.telemetry.lab.app-savedstate-1.2.1-25 C:\Users\DELL\.gradle\caches\transforms-3\844b48c82647b3b49df541a3dc47f274\transformed\savedstate-1.2.1\res
+com.telemetry.lab.app-ui-tooling-preview-release-26 C:\Users\DELL\.gradle\caches\transforms-3\8a2e9b476ce55e90f661450a5549bbda\transformed\ui-tooling-preview-release\res
+com.telemetry.lab.app-work-runtime-2.9.0-27 C:\Users\DELL\.gradle\caches\transforms-3\92692a63be43afb9152d446665498ad7\transformed\work-runtime-2.9.0\res
+com.telemetry.lab.app-lifecycle-viewmodel-compose-2.7.0-28 C:\Users\DELL\.gradle\caches\transforms-3\942481d24187b16c8c73e6ba0ec1e385\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.telemetry.lab.app-material-ripple-release-29 C:\Users\DELL\.gradle\caches\transforms-3\966fc58bdf8abc4051de81dac1e76f36\transformed\material-ripple-release\res
+com.telemetry.lab.app-metrics-performance-1.0.0-beta01-30 C:\Users\DELL\.gradle\caches\transforms-3\9e8d90b1f7c61855ba03423d2801e60c\transformed\metrics-performance-1.0.0-beta01\res
+com.telemetry.lab.app-savedstate-ktx-1.2.1-31 C:\Users\DELL\.gradle\caches\transforms-3\a33d3b69bbbd40aa95a427ac761ce98f\transformed\savedstate-ktx-1.2.1\res
+com.telemetry.lab.app-ui-unit-release-32 C:\Users\DELL\.gradle\caches\transforms-3\a8c65115a37023eb48a41e7d78d61bd6\transformed\ui-unit-release\res
+com.telemetry.lab.app-lifecycle-viewmodel-2.7.0-33 C:\Users\DELL\.gradle\caches\transforms-3\aa57b54ee43be93d52be8106cac9bc26\transformed\lifecycle-viewmodel-2.7.0\res
+com.telemetry.lab.app-activity-compose-1.8.2-34 C:\Users\DELL\.gradle\caches\transforms-3\ac909707f952ef81140483dc688a7c7e\transformed\activity-compose-1.8.2\res
+com.telemetry.lab.app-lifecycle-livedata-core-2.7.0-35 C:\Users\DELL\.gradle\caches\transforms-3\b01d53edaf91da49d10c413ea5cf8896\transformed\lifecycle-livedata-core-2.7.0\res
+com.telemetry.lab.app-lifecycle-runtime-2.7.0-36 C:\Users\DELL\.gradle\caches\transforms-3\b03fadf1cf6219c4a97783a5d84eff33\transformed\lifecycle-runtime-2.7.0\res
+com.telemetry.lab.app-customview-poolingcontainer-1.0.0-37 C:\Users\DELL\.gradle\caches\transforms-3\b1d3aea71da5f7ddfa29399809306e0e\transformed\customview-poolingcontainer-1.0.0\res
+com.telemetry.lab.app-ui-util-release-38 C:\Users\DELL\.gradle\caches\transforms-3\b1e6b38ffe3569686e60bd7421c52f5f\transformed\ui-util-release\res
+com.telemetry.lab.app-sqlite-2.3.0-39 C:\Users\DELL\.gradle\caches\transforms-3\bb7e356b619ec6a9e98c6de5460ef908\transformed\sqlite-2.3.0\res
+com.telemetry.lab.app-work-runtime-ktx-2.9.0-40 C:\Users\DELL\.gradle\caches\transforms-3\bd2ec96b63068a45c6b009031245d4d3\transformed\work-runtime-ktx-2.9.0\res
+com.telemetry.lab.app-lifecycle-runtime-ktx-2.7.0-41 C:\Users\DELL\.gradle\caches\transforms-3\c2b2572601c6d2c2b4fa595a6ea91cf5\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.telemetry.lab.app-emoji2-1.3.0-42 C:\Users\DELL\.gradle\caches\transforms-3\c8104289d4287636769eb42d9991cfda\transformed\emoji2-1.3.0\res
+com.telemetry.lab.app-ui-tooling-release-43 C:\Users\DELL\.gradle\caches\transforms-3\cbe21a73f67117163f6633c47359bd32\transformed\ui-tooling-release\res
+com.telemetry.lab.app-core-1.12.0-44 C:\Users\DELL\.gradle\caches\transforms-3\d103f0e0c0ac4c78bbd7a43a1ed09c15\transformed\core-1.12.0\res
+com.telemetry.lab.app-material-release-45 C:\Users\DELL\.gradle\caches\transforms-3\d98e376bc52353205d36c47aa52dab12\transformed\material-release\res
+com.telemetry.lab.app-lifecycle-livedata-2.7.0-46 C:\Users\DELL\.gradle\caches\transforms-3\e0c71fb1b113a2631d5c798627849b1d\transformed\lifecycle-livedata-2.7.0\res
+com.telemetry.lab.app-annotation-experimental-1.4.0-47 C:\Users\DELL\.gradle\caches\transforms-3\e22d35302afb25250ec2a6cb7c074b05\transformed\annotation-experimental-1.4.0\res
+com.telemetry.lab.app-ui-test-manifest-1.6.1-48 C:\Users\DELL\.gradle\caches\transforms-3\e3e4131f4af13e149a511e370b4cc6b0\transformed\ui-test-manifest-1.6.1\res
+com.telemetry.lab.app-core-ktx-1.12.0-49 C:\Users\DELL\.gradle\caches\transforms-3\e704ad1ee873cb6c9eedecbea86355c3\transformed\core-ktx-1.12.0\res
+com.telemetry.lab.app-lifecycle-runtime-compose-2.7.0-50 C:\Users\DELL\.gradle\caches\transforms-3\ea1ead1f5caa3cefc57e00213a53f3d7\transformed\lifecycle-runtime-compose-2.7.0\res
+com.telemetry.lab.app-activity-1.8.2-51 C:\Users\DELL\.gradle\caches\transforms-3\ef82bf57afe19a9bf06de43b55598747\transformed\activity-1.8.2\res
+com.telemetry.lab.app-resValues-52 C:\Users\DELL\StudioProjects\Telemetry App\app\build\generated\res\resValues\debug
+com.telemetry.lab.app-packageDebugResources-53 C:\Users\DELL\StudioProjects\Telemetry App\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.telemetry.lab.app-packageDebugResources-54 C:\Users\DELL\StudioProjects\Telemetry App\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.telemetry.lab.app-merged_res-55 C:\Users\DELL\StudioProjects\Telemetry App\app\build\intermediates\merged_res\debug
+com.telemetry.lab.app-debug-56 C:\Users\DELL\StudioProjects\Telemetry App\app\src\debug\res
+com.telemetry.lab.app-main-57 C:\Users\DELL\StudioProjects\Telemetry App\app\src\main\res
